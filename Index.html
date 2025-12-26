@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Himanshu Tiwari — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+
+
+</head>
+<body>
+
+  <!-- Particle canvas (hero background) -->
+  <canvas id="particles" class="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header upgraded">
+
+    <div class="container header-inner">
+  
+      <!-- Brand -->
+      <div class="brand hover-glow">
+        <div class="logo-mark"></div>
+        <div class="brand-text">
+          <strong>Himanshu</strong>
+          <small>Tiwari</small>
+        </div>
+      </div>
+  
+      <!-- Desktop Nav -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+  
+      <!-- Desktop CTA -->
+      <div class="header-cta">
+        <a href="Resume.pdf" download class="btn btn-ghost">Resume</a>
+        <a href="#contact" class="btn btn-primary glow-btn">Hire Me</a>
+      </div>
+  
+      <!-- MOBILE MENU (PURE CSS) -->
+      <input type="checkbox" id="menuToggle">
+      <label for="menuToggle" class="mobile-menu-btn">
+        <span></span><span></span><span></span>
+      </label>
+  
+    </div>
+  
+    <!-- MOBILE PANEL -->
+    <div class="mobile-nav-panel">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  
+  </header>
+  
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-left reveal">
+          <p class="eyebrow">MERN • Java • SQL • IoT</p>
+          <h1 class="hero-title">Hi — I'm <span class="accent">Himanshu Tiwari</span></h1>
+
+          <p class="hero-lead">
+            I build production-ready web applications and IoT systems — focusing on clean architecture, performance and delightful UX.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+          </div>
+        </div>
+
+        <aside class="hero-right reveal tilt">
+          <div class="profile-card">
+            <div class="profile-photo">
+              <img src="Gemini_Generated_Image_waq5ovwaq5ovwaq5.png" alt="Himanshu Tiwari — profile photo">
+            </div>
+            <div class="profile-meta">
+              <h3>Himanshu Tiwari</h3>
+              <p class="muted">MERN Stack Developer</p>
+
+              <div class="profile-stats">
+                <div><strong>1+</strong><span>Years</span></div>
+                <div><strong>8+</strong><span>Projects</span></div>
+                <div><strong>Open</strong><span>To work</span></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container reveal">
+        <h2>About Me</h2>
+        <p class="lead">
+          I am a MERN Stack developer with practical experience in Java, SQL and IoT. I focus on writing maintainable code,
+          designing scalable systems and shipping usable products.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <h4>What I do</h4>
+            <p>Full-stack web apps, REST APIs, real-time systems and IoT prototypes with reliable alerting & integrations.</p>
+          </div>
+          <div class="about-card">
+            <h4>How I work</h4>
+            <p>Agile mindset, test and instrument features, prioritize performance, and collaborate with designers/PMs.</p>
+          </div>
+          <div class="about-card">
+            <h4>Tools</h4>
+            <p>React, Node.js, Express, MongoDB, MySQL, Git, Docker, basic GCP, and Embedded C for IoT prototypes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS (with animated bars) -->
+    <section id="skills" class="section">
+      <div class="container reveal">
+        <h2>Skills</h2>
+        <p class="sub">Technical strengths, tools & libraries</p>
+
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="skill-head"><h4>Frontend</h4><span>90%</span></div>
+            <div class="skill-bar" data-level="90"><i></i></div>
+            <p class="skill-list">HTML • CSS • JavaScript • React</p>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><h4>Backend</h4><span>85%</span></div>
+            <div class="skill-bar" data-level="85"><i></i></div>
+            <p class="skill-list">Node.js • Express • Java</p>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><h4>Databases</h4><span>80%</span></div>
+            <div class="skill-bar" data-level="80"><i></i></div>
+            <p class="skill-list">MongoDB • MySQL</p>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><h4>Embedded / IoT</h4><span>75%</span></div>
+            <div class="skill-bar" data-level="75"><i></i></div>
+            <p class="skill-list">Sensors • Microcontrollers • Alerts</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS with modals -->
+    <section id="projects" class="section">
+      <div class="container reveal">
+        <h2>Selected Projects</h2>
+        <p class="sub">Click View to open details</p>
+
+        <div class="projects-grid">
+          <!-- each card has data attributes for the modal -->
+          <article class="project-card tilt" data-title="Full Stack Internship — Hanumant Technology" data-desc="Built MERN features, integrated REST APIs, improved UI and performance across multiple pages." data-tech="React,Node,Express,MongoDB">
+            <h3>Full Stack Internship</h3>
+            <p>MERN application development, feature work and QA.</p>
+            <div class="card-actions">
+              <button class="btn btn-sm open-project">View</button>
+              <a href="#" class="btn btn-ghost">Code</a>
+            </div>
+          </article>
+
+          <article class="project-card tilt" data-title="KYC Simulation" data-desc="Simulated KYC processing flows and built report automation in Excel and dashboards." data-tech="Excel,Docs">
+            <h3>KYC Simulation</h3>
+            <p>Process flows, compliance checks and reporting.</p>
+            <div class="card-actions">
+              <button class="btn btn-sm open-project">View</button>
+              <a href="#" class="btn btn-ghost">Docs</a>
+            </div>
+          </article>
+
+          <article class="project-card tilt" data-title="Jarvis Voice Assistant" data-desc="Python voice assistant to automate simple tasks and commands." data-tech="Python,Speech">
+            <h3>Jarvis Assistant</h3>
+            <p>Voice-driven automation and simple NLP flows.</p>
+            <div class="card-actions">
+              <button class="btn btn-sm open-project">View</button>
+              <a href="#" class="btn btn-ghost">Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card tilt" data-title="Vehicle Accident Detection — IoT" data-desc="Real-time crash detection with sensors and immediate alerting to contacts." data-tech="Embedded,IoT">
+            <h3>Accident Detection (IoT)</h3>
+            <p>Sensors, real-time triggers and SMS/email alerts.</p>
+            <div class="card-actions">
+              <button class="btn btn-sm open-project">View</button>
+              <a href="#" class="btn btn-ghost">Docs</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION: new design -->
+    <section id="education" class="section">
+      <div class="container reveal">
+        <h2>Education & Certifications</h2>
+        <p class="sub">Academic background and certifications</p>
+
+        <div class="edu-grid">
+          <div class="edu-card">
+            <div class="edu-left">
+              <span class="edu-year">2021–2025</span>
+            </div>
+            <div class="edu-right">
+              <h4>B.Tech — Information Technology</h4>
+              <p>BBD NITM (AKTU) • 8.1 SGPA</p>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-left">
+              <span class="edu-year">2018–2021</span>
+            </div>
+            <div class="edu-right">
+              <h4>Diploma — Electronics Engineering</h4>
+              <p>LPL (BTEUP) • 79.8%</p>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-left">
+              <span class="edu-year">2018</span>
+            </div>
+            <div class="edu-right">
+              <h4>Intermediate (12th)</h4>
+              <p>Avadh Collegiate  77.50% • UP Board</p>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-left">
+              <span class="edu-year">2016</span>
+            </div>
+            <div class="edu-right">
+              <h4>High School (10th)</h4>
+              <p>Avadh Collegiate  78.83% • UP Board</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container reveal">
+        <h2>Contact</h2>
+        <p class="sub">Have a project? Let's chat.</p>
+    
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form">
+            <input name="name" id="name" type="text" placeholder="Your name" required>
+            <input name="email" id="email" type="email" placeholder="Email address" required>
+            <textarea name="message" id="message" rows="6" placeholder="Tell me about your project" required></textarea>
+    
+            <div class="form-row">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <span id="formStatus" class="muted"></span>
+            </div>
+          </form>
+    
+          <aside class="contact-info">
+            <div class="info-card">
+              <h4>Office</h4>
+              <p>Lucknow, Uttar Pradesh (Remote friendly)</p>
+            </div>
+    
+            <div class="info-card">
+              <h4>Email</h4>
+              <p>
+                <a href="mailto:himanshutiwari96962@gmail.com">
+                  himanshutiwari96962@gmail.com
+                </a>
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LONG ATTRACTIVE FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <div class="logo-compact">
+            <div class="logo-mark small" aria-hidden="true"></div>
+            <div>
+              <strong>Himanshu Tiwari</strong>
+              <div class="muted">MERN • Java • IoT</div>
+            </div>
+          </div>
+          <p class="muted">Building production-ready web applications and IoT prototypes focused on performance and user experience.</p>
+
+          <div class="newsletter">
+            <label for="newsletter" class="muted">Get occasional updates</label>
+            <div class="newsletter-row">
+              <input id="newsletter" type="email" placeholder="Your email">
+              <button id="subscribeBtn" class="btn btn-primary">Subscribe</button>
+            </div>
+            <small id="subscribeMsg" class="muted"></small>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="resume.pdf" download>Resume</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p class="muted">Email: <a href="mailto:himanshutiwari96962@gmail.com">himanshutiwari96962@gmail.com</a></p>
+          <p class="muted">Phone: <a href="tel:+917652052754">+91 76520 52754</a></p>
+
+          <div class="footer-socials">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+
+        <div class="footer-legal">
+          <h4>Legal & More</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-inner">
+        <p>© <span id="year"></span> Himanshu Tiwari — All rights reserved</p>
+        <p class="muted">Designed & built with care • Want this design? Reach out.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-body">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div id="modalTech" class="modal-tech"></div>
+      <div class="modal-cta">
+        <a href="#" class="btn btn-primary">View Project</a>
+        <button class="btn btn-ghost modal-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+    
+      if (!window.emailjs) {
+        console.error("❌ EmailJS SDK not loaded");
+        return;
+      }
+    
+      // INIT
+      emailjs.init("nX8f_jDe_lDbRtb-f");
+    
+      const form = document.getElementById("contactForm");
+      const status = document.getElementById("formStatus");
+    
+      if (!form) {
+        console.error("❌ Contact form not found");
+        return;
+      }
+    
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+    
+        status.textContent = "Sending...";
+        status.style.color = "#aaa";
+    
+        emailjs.send(
+          "service_2ki54t7",
+          "template_xymd71o",
+          {
+            name: document.getElementById("name").value,
+            email: document.getElementById("email").value,
+            message: document.getElementById("message").value
+          }
+        )
+        .then(function () {
+          status.textContent = "Message sent successfully ✅";
+          status.style.color = "#bfe8c6";
+          form.reset();
+    
+          setTimeout(() => {
+            status.textContent = "";
+          }, 4000);
+        })
+        .catch(function (error) {
+          console.error("EmailJS Error:", error);
+          status.textContent = "Failed to send ❌";
+          status.style.color = "#ffabab";
+        });
+      });
+    
+    })();
+    </script>
+     
+
+  <!-- SCRIPTS: particles, reveal, skill bars, modals, navbar underline -->
+  <script>
+  // basic helpers
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* 1) PARTICLES (simple, efficient) */
+  (function initParticles(){
+    const canvas = document.getElementById('particles');
+    if(!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let w = canvas.width = innerWidth;
+    let h = canvas.height = innerHeight;
+    const particles = [];
+    const count = Math.floor((w*h)/90000); // density based on viewport
+    for(let i=0;i<count;i++){
+      particles.push({
+        x: Math.random()*w,
+        y: Math.random()*h,
+        r: Math.random()*1.8+0.6,
+        vx: (Math.random()-0.5)*0.15,
+        vy: (Math.random()-0.5)*0.15,
+        alpha: 0.06 + Math.random()*0.08
+      });
+    }
+    function draw(){
+      ctx.clearRect(0,0,w,h);
+      for(const p of particles){
+        p.x += p.vx; p.y += p.vy;
+        if(p.x < -10) p.x = w+10;
+        if(p.x > w+10) p.x = -10;
+        if(p.y < -10) p.y = h+10;
+        if(p.y > h+10) p.y = -10;
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(217,208,184,'+p.alpha+')'; // sand-ish tone
+        ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+        ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    }
+    draw();
+    addEventListener('resize', () => { w = canvas.width = innerWidth; h = canvas.height = innerHeight; });
+  })();
+
+  /* 2) NAVBAR smooth underline (active on hover) - CSS handled; optional JS to highlight current section */
+  // mark active nav on scroll
+  (function navActiveOnScroll(){
+    const links = document.querySelectorAll('.main-nav .nav-link, .main-nav a');
+    const sections = Array.from(document.querySelectorAll('main section, #education'));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        const id = en.target.id;
+        const link = document.querySelector('.main-nav a[href="#'+id+'"]');
+        if(en.isIntersecting){
+          document.querySelectorAll('.main-nav a').forEach(a=>a.classList.remove('active'));
+          if(link) link.classList.add('active');
+        }
+      });
+    }, { threshold: 0.35 });
+    sections.forEach(s => observer.observe(s));
+  })();
+
+  /* 3) SCROLL REVEAL */
+  (function revealOnScroll(){
+    const els = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach(en => {
+        if(en.isIntersecting){ en.target.classList.add('show'); obs.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(e => io.observe(e));
+  })();
+
+  /* 4) SKILL BARS animate when visible */
+  (function skillBars(){
+    const bars = document.querySelectorAll('.skill-bar');
+    if(!bars.length) return;
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach(en => {
+        if(en.isIntersecting){
+          const bar = en.target;
+          const level = bar.getAttribute('data-level') || '70';
+          const inner = bar.querySelector('i');
+          inner.style.width = level + '%';
+          inner.style.transition = 'width 1.6s cubic-bezier(.2,.9,.2,1)';
+          obs.unobserve(bar);
+        }
+      });
+    }, { threshold: 0.3 });
+    bars.forEach(b => io.observe(b));
+  })();
+
+  /* 5) TILT micro-interaction for .tilt items */
+  (function tilt(){
+    const els = document.querySelectorAll('.tilt');
+    els.forEach(el=>{
+      el.addEventListener('mousemove', e=>{
+        const r = el.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = `perspective(900px) rotateX(${(-y*7)}deg) rotateY(${x*10}deg)`;
+      });
+      el.addEventListener('mouseleave', ()=> el.style.transform = '');
+    });
+  })();
+
+  /* 6) PROJECT MODALS */
+  (function projectModal(){
+    const modal = document.getElementById('projectModal');
+    const title = document.getElementById('modalTitle');
+    const desc = document.getElementById('modalDesc');
+    const tech = document.getElementById('modalTech');
+
+    document.querySelectorAll('.open-project').forEach(btn=>{
+      btn.addEventListener('click', (e)=>{
+        const card = e.currentTarget.closest('.project-card');
+        const t = card.dataset.title || card.querySelector('h3').innerText;
+        const d = card.dataset.desc || card.querySelector('p').innerText;
+        const techs = (card.dataset.tech || '').split(',');
+        title.textContent = t;
+        desc.textContent = d;
+        tech.innerHTML = '';
+        techs.forEach(tt=>{
+          if(!tt) return;
+          const s = document.createElement('span');
+          s.className = 'tech-badge';
+          s.textContent = tt.trim();
+          tech.appendChild(s);
+        });
+        modal.setAttribute('aria-hidden','false');
+        modal.classList.add('open');
+      });
+    });
+
+    modal.querySelectorAll('.modal-close').forEach(btn=>{
+      btn.addEventListener('click', ()=> {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden','true');
+      });
+    });
+
+    modal.addEventListener('click', (e)=> { if(e.target === modal) { modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); }});
+  })();
+
+
+  
+ 
+  /* 8) Newsletter subscribe (simulate) */
+  (function newsletter(){
+    const btn = document.getElementById('subscribeBtn');
+    const input = document.getElementById('newsletter');
+    const msg = document.getElementById('subscribeMsg');
+    if(!btn || !input) return;
+    btn.addEventListener('click', ()=>{
+      const v = input.value || '';
+      if(!v.includes('@')) { msg.textContent = 'Enter a valid email'; msg.style.color = '#ffabab'; return; }
+      msg.style.color = '#bfe8c6';
+      msg.textContent = 'Subscribed — thanks! 🎉';
+      setTimeout(()=> { msg.textContent = ''; input.value=''; }, 3000);
+    });
+  })();
+
+  // small accessibility: stop animation if prefers-reduced-motion
+  (function reduceMotion(){ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ document.querySelectorAll('.tilt, .reveal, .particles-canvas').forEach(n=>n.style.animation='none'); } })();
+
+  </script>
+</body>
+</html>
